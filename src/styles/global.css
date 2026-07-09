@@ -10,8 +10,8 @@
   --color-cloud: #f9f9f9;
 
   /* Sky gradients */
-  --color-sky-top: #A8D0F0;
-  --color-sky-bottom: #D6ECFB;
+  --color-sky-top: #B0C6E2;
+  --color-sky-bottom: #F0E5E9;
 }
 
 @layer base {
@@ -30,5 +30,13 @@
 
 
 @layer components {
+
+  .card-glass {
+    @apply bg-cloud/15 backdrop-blur-lg border-text transition-colors duration-500;
+  }
+
+  .card-glass:hover {
+    @apply bg-cloud/45;
+  }
     
 }

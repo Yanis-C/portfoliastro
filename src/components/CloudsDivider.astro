@@ -9,6 +9,7 @@ interface Props {
 
 const { size } = Astro.props;
 const Divider = size === "mini" ? MiniDivider : NormalDivider;
+const sizeClasses = size === "mini" ? "h-[100px] md:h-[120px]" : "h-[200px] md:h-[250px]";
 ---
 
-<Divider class="w-full h-auto py-4" />
+<Divider class={`w-full block my-4 ${sizeClasses}`} preserveAspectRatio="none" />
