@@ -1,1 +1,34 @@
 @import "tailwindcss";
+
+@theme {
+  --color-text: #2e4372;
+  --color-text-soft: #6b7aa0;
+
+  --color-accent: #c8472a;
+  --color-accent-hover: #a8381f;
+
+  --color-cloud: #f9f9f9;
+
+  /* Sky gradients */
+  --color-sky-top: #A8D0F0;
+  --color-sky-bottom: #D6ECFB;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-jakarta);
+    margin: 0;
+    width: 100%;
+    min-height: 100%;
+  }
+
+  span, p, h1, h2, h3, h4, h5, h6 {
+    color: var(--color-text);
+  }
+
+}
+
+
+@layer components {
+    
+}

@@ -1,0 +1,14 @@
+---
+import MiniDivider from "../assets/clouds-mini-divider.svg";
+import NormalDivider from "../assets/clouds-divider.svg";
+type Size = "mini" | "normal";
+
+interface Props {
+  size: Size;
+}
+
+const { size } = Astro.props;
+const Divider = size === "mini" ? MiniDivider : NormalDivider;
+---
+
+<Divider class="w-full h-auto py-4" />
